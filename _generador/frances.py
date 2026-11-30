@@ -87,6 +87,53 @@ FR = {
   ["Faites-vous aussi des rénovations partielles ?", "Oui : seulement la salle de bain, la cuisine, les sols ou l’électricité, ou une rénovation par étapes."]],
  "cta_h": "Parlons de votre rénovation", "cta_p": "Indiquez la commune, le type de logement et ce que vous voulez changer. Nous vous répondons pour organiser une visite.", "wa": "Bonjour Proinstal Empordà, je voudrais un devis de rénovation"
 },
+"banys": {
+ "slug": "fr/services/renovation-salle-de-bain-costa-brava.html",
+ "nom": "Rénovation de salles de bain",
+ "title": "Rénovation de salle de bain sur la Costa Brava | Proinstal",
+ "desc": "Rénovation de salle de bain à Roses, Empuriabrava et dans l’Empordà : douche, plomberie, carrelage, ventilation et mobilier. Demandez un devis en français.",
+ "eyebrow": "Salle de bain · Douche · Plomberie",
+ "h1": "Rénovation de salle de bain sur la Costa Brava",
+ "intro": "À Roses, Empuriabrava et dans l’Empordà, nous refaisons votre salle de bain ou remplaçons votre baignoire par une douche. Devis et suivi en français.",
+ "alt": "Salle de bain avec douche vitrée et meuble vasque",
+ "e2": "Un seul interlocuteur",
+ "h2": "De la plomberie aux finitions",
+ "lead": "Lors de la visite, nous vérifions l’état des canalisations, les possibilités de modifier la douche ou le lavabo, l’éclairage et la ventilation. Vous recevez un devis détaillé qui précise les travaux et les matériaux prévus.",
+ "context": [
+  ["Si votre salle de bain fait partie d’un chantier plus large, retrouvez nos prestations de ", None],
+  ["rénovation à Roses", "fr/villes/renovation-roses-espagne.html"],
+  [" et de ", None],
+  ["rénovation à Empuriabrava", "fr/villes/renovation-empuriabrava.html"],
+  [".", None],
+ ],
+ "llista": [
+  "Remplacement d’une baignoire par un receveur de douche avec paroi.",
+  "Rénovation des arrivées d’eau, des évacuations et de la robinetterie.",
+  "Pose de carrelage et de revêtements adaptés aux pièces humides.",
+  "Installation de sanitaires, de mobilier, d’éclairage et de ventilation.",
+  "Adaptation de la salle de bain aux besoins des personnes à mobilité réduite.",
+ ],
+ "h2b": "Quel est votre projet ?",
+ "fitxes": [
+  ["Rénovation complète", "Nous reprenons la distribution de la pièce, les installations et les finitions en fonction de vos besoins."],
+  ["Remplacer une baignoire", "Nous déposons la baignoire, adaptons l’évacuation et posons la douche et sa paroi en reprenant les revêtements autour."],
+  ["Résidence secondaire", "Indiquez-nous vos dates de présence et les possibilités d’accès. Nous pouvons faire le point en français et vous envoyer des photos de l’avancement."],
+ ],
+ "faq": [
+  ["Combien coûte la rénovation d’une salle de bain ?", "Le prix dépend de la surface, de l’état de la plomberie et des matériaux retenus. Après la visite, nous vous remettons un devis détaillé."],
+  ["Peut-on remplacer la baignoire sans refaire toute la pièce ?", "Oui, si l’état des installations le permet. Nous vérifions la hauteur de l’évacuation et l’état des revêtements avant de proposer une solution."],
+  ["Combien de temps durent les travaux ?", "Le calendrier dépend de la taille de la pièce et des installations à reprendre. Nous vous le communiquons avant de commencer pour que vous puissiez vous organiser."],
+  ["Pouvez-vous préparer un devis si je vis en France ?", "Vous pouvez nous envoyer des photos et les dimensions approximatives par WhatsApp. Indiquez la commune et vos prochaines dates de présence pour organiser la visite."],
+ ],
+ "cta_h": "Demandez un devis pour votre salle de bain",
+ "cta_p": "Indiquez la commune, les dimensions approximatives et les travaux souhaités. Nous vous répondons en français. Vous pouvez nous appeler du lundi au vendredi, de 8 h à 18 h.",
+ "contact_steps": [
+  "Contactez-nous par téléphone, WhatsApp ou via le formulaire en français.",
+  "Précisez si vous souhaitez refaire toute la salle de bain ou remplacer un équipement.",
+  "Si vous le pouvez, joignez des photos de la pièce et indiquez vos dates de présence.",
+ ],
+ "wa": "Bonjour Proinstal Empordà, je voudrais un devis pour rénover une salle de bain.",
+},
 "manteniment": {
  "slug": "fr/services/entretien-residence-secondaire-costa-brava.html", "nom": "Entretien de résidences secondaires",
  "title": "Entretien de résidence secondaire sur la Costa Brava | Proinstal",
@@ -161,7 +208,7 @@ FR = {
  "cta_h": "Une maison à réhabiliter ?", "cta_p": "Envoyez-nous des photos de la façade ou de la maison et la commune.", "wa": "Bonjour Proinstal Empordà, je voudrais réhabiliter une maison"
 },
 "roses": {
- "context": [["Pour vos travaux, consultez nos services : ", None], ["plomberie à Roses et Empuriabrava", "fr/services/plombier-roses-empuriabrava-espagne.html"], [", ", None], ["électricité à Roses, Empuriabrava et Cadaqués", "fr/services/electricien-roses-empuriabrava-espagne.html"], [" et ", None], ["installation et entretien de climatisation", "fr/services/climatisation-roses-empuriabrava-espagne.html"], [". Nous intervenons dans tout l’Alt Empordà.", None]],
+ "context": [["Vous refaites votre salle de bain ? Découvrez notre service de ", None], ["rénovation de salles de bain", "fr/services/renovation-salle-de-bain-costa-brava.html"], [". ", None], ["Pour vos travaux, consultez nos services : ", None], ["plomberie à Roses et Empuriabrava", "fr/services/plombier-roses-empuriabrava-espagne.html"], [", ", None], ["électricité à Roses, Empuriabrava et Cadaqués", "fr/services/electricien-roses-empuriabrava-espagne.html"], [" et ", None], ["installation et entretien de climatisation", "fr/services/climatisation-roses-empuriabrava-espagne.html"], [". Nous intervenons dans tout l’Alt Empordà.", None]],
  "cta_h": "Un projet à Roses ?",
  "cta_p": "Pour demander un devis, indiquez la commune, les travaux souhaités et la date qui vous convient. Horaires de contact : du lundi au vendredi, de 8 h à 18 h. Fermé le samedi et le dimanche.",
  "contact_steps": ["Choisissez le téléphone, WhatsApp ou le formulaire de contact.", "Décrivez les travaux souhaités et précisez l’adresse du chantier dans votre message.", "Vous pouvez joindre des photos à votre message WhatsApp pour expliquer votre demande."],
@@ -183,7 +230,7 @@ FR = {
   ["Parlez-vous français ?", "Oui. Nous vous répondons en français par téléphone, WhatsApp et e-mail."]]
 },
 "empuriabrava": {
- "context": [["Pour vos travaux, consultez nos services : ", None], ["plomberie à Roses et Empuriabrava", "fr/services/plombier-roses-empuriabrava-espagne.html"], [", ", None], ["électricité à Roses, Empuriabrava et Cadaqués", "fr/services/electricien-roses-empuriabrava-espagne.html"], [" et ", None], ["installation et entretien de climatisation", "fr/services/climatisation-roses-empuriabrava-espagne.html"], [". Nous intervenons dans tout l’Alt Empordà.", None]],
+ "context": [["Vous refaites votre salle de bain ? Découvrez notre service de ", None], ["rénovation de salles de bain", "fr/services/renovation-salle-de-bain-costa-brava.html"], [". ", None], ["Pour vos travaux, consultez nos services : ", None], ["plomberie à Roses et Empuriabrava", "fr/services/plombier-roses-empuriabrava-espagne.html"], [", ", None], ["électricité à Roses, Empuriabrava et Cadaqués", "fr/services/electricien-roses-empuriabrava-espagne.html"], [" et ", None], ["installation et entretien de climatisation", "fr/services/climatisation-roses-empuriabrava-espagne.html"], [". Nous intervenons dans tout l’Alt Empordà.", None]],
  "cta_h": "Un projet à Empuriabrava ?",
  "cta_p": "Pour demander un devis, indiquez la commune, les travaux souhaités et la date qui vous convient. Horaires de contact : du lundi au vendredi, de 8 h à 18 h. Fermé le samedi et le dimanche.",
  "contact_steps": ["Choisissez le téléphone, WhatsApp ou le formulaire de contact.", "Décrivez les travaux souhaités et précisez l’adresse du chantier dans votre message.", "Vous pouvez joindre des photos à votre message WhatsApp pour expliquer votre demande."],
