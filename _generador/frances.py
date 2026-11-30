@@ -29,13 +29,14 @@ FR = {
   ["neteja-circuits", "Nettoyage et entretien des circuits de chauffage", "Nous contrôlons et nettoyons les circuits de chauffage pour aider à rétablir leur rendement. Si la chaleur se répartit mal entre les radiateurs ou les pièces, nous vérifions l’état du circuit avant de proposer une intervention."],
  ],
  "slug": "fr/services/climatisation-roses-empuriabrava-espagne.html", "nom": "Climatisation",
- "title": "Climatisation à Roses et Empuriabrava (Espagne) : installation | Proinstal",
- "desc": "Installation, réparation et entretien de climatisation à Roses, Empuriabrava, L’Escala et Figueres, Espagne : splits, gainable et pompes à chaleur réversibles. On parle français.",
- "eyebrow": "Climatisation · Splits · Gainable", "h1": "Climatisation à Roses et Empuriabrava",
- "intro": "Nous installons, réparons et entretenons la climatisation dans l’Alt et le Baix Empordà : splits, multisplits, gainable et pompes à chaleur réversibles qui chauffent aussi en hiver, pour maisons, appartements et commerces. Nous intervenons dans tout l’Alt Empordà, notamment à Vilajuïga, Cadaqués, Roses, Empuriabrava, Figueres, Palau-saverdera et Pau, ainsi que dans le Baix Empordà.",
+ "title": "Climatisation à Roses et Empuriabrava | Pose, dépannage, entretien",
+ "desc": "Installation, dépannage et entretien de climatisation à Roses, Empuriabrava et dans l’Empordà. Contactez Proinstal par téléphone ou WhatsApp pour un devis en français.",
+ "eyebrow": "Installation · Dépannage · Entretien", "h1": "Climatisation à Roses et Empuriabrava",
+ "intro": "Nous installons, dépannons et entretenons votre climatisation à Roses, à Empuriabrava et dans l’Empordà. Expliquez-nous votre besoin en français.",
  "alt": "Unité intérieure de climatisation de type split fixée au mur",
  "e2": "Confort toute l’année", "h2": "Le bon appareil pour chaque pièce",
  "lead": "Nous regardons la taille et l’orientation de chaque pièce avant de proposer un appareil. Trop petit, il ne suffit pas ; trop grand, il consomme pour rien. Nous choisissons aussi l’emplacement du groupe extérieur et le passage des liaisons.",
+ "context": [["Nous intervenons dans tout l’Alt Empordà, notamment à Vilajuïga, Cadaqués, Roses, Empuriabrava, Figueres, Palau-saverdera et Pau, ainsi que dans le Baix Empordà.", None]],
  "llista": ["Splits et multisplits pour chambres et séjours.", "Climatisation gainable avec bouches dans chaque pièce.", "Pompes à chaleur réversibles, froid et chaud.", "Entretien, nettoyage des filtres et contrôle avant l’été.", "Réparation de pannes et remplacement d’appareils anciens."],
  "h2b": "Installation, réparation et entretien",
  "fitxes": [["Installation", "Étude de la pièce, emplacement des unités, liaisons frigorifiques, évacuation et circuit électrique."], ["Réparation", "Appareils qui ne refroidissent plus, qui fuient, font du bruit ou affichent une erreur."], ["Entretien", "Nettoyage et contrôle pour arriver à l’été avec un appareil prêt, y compris en votre absence."]],
@@ -44,7 +45,7 @@ FR = {
   ["Split ou gainable ?", "Le split est la solution la plus directe pour une ou deux pièces. Le gainable répartit l’air dans toute la maison avec un seul appareil caché dans le faux plafond. Nous vous conseillons lors de la visite."],
   ["La tramontane et le sel abîment-ils le groupe extérieur ?", "Le groupe doit être bien fixé et, en bord de mer, mieux protégé et nettoyé plus souvent. Nous en tenons compte au moment de choisir son emplacement."],
   ["Pouvez-vous préparer la climatisation avant notre arrivée ?", "Oui. Nous faisons l’entretien au printemps pour que tout fonctionne le jour où vous arrivez."]],
- "cta_h": "Installer ou réparer votre climatisation ?", "cta_p": "Nos réalisations comprennent des travaux variés à Santa Margarida (Roses) et à Empuriabrava. Pour demander un devis, indiquez la commune, votre besoin et le nombre de pièces. Précisez si vous avez déjà un appareil. Horaires de contact : du lundi au vendredi, de 8 h à 18 h. Fermé le samedi et le dimanche.", "contact_steps": ["Choisissez le téléphone, WhatsApp ou le formulaire de contact.", "Indiquez la commune, le nombre de pièces, votre besoin et la date souhaitée.", "Si vous le souhaitez, joignez une photo de l’appareil à votre message WhatsApp ; nous pourrons ensuite discuter de votre demande."], "wa": "Bonjour Proinstal Empordà, je voudrais des informations sur la climatisation"
+ "cta_h": "Une installation, une panne ou un entretien ?", "cta_p": "Nos réalisations comprennent des travaux variés à Santa Margarida (Roses) et à Empuriabrava. Pour demander un devis, indiquez la commune, votre besoin et le nombre de pièces. Précisez si vous avez déjà un appareil. Horaires de contact : du lundi au vendredi, de 8 h à 18 h. Fermé le samedi et le dimanche.", "contact_steps": ["Choisissez le téléphone, WhatsApp ou le formulaire de contact.", "Indiquez la commune, le nombre de pièces, votre besoin et la date souhaitée.", "Si vous le souhaitez, joignez une photo de l’appareil à votre message WhatsApp ; nous pourrons ensuite discuter de votre demande."], "wa": "Bonjour Proinstal Empordà,\nJ’ai besoin d’une installation, d’un dépannage ou d’un entretien de climatisation.\nCommune :\nBesoin ou problème constaté :"
 },
 "electricitat": {
  "sections": [
