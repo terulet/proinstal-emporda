@@ -336,10 +336,10 @@ PORTADA = {
             ('alt="Abans"', 'alt="Antes"'), ('alt="Després"', 'alt="Después"'),
             ('>📞 Trucar</a>', '>📞 Llamar</a>'), ('>Privacitat</a>', '>Privacidad</a>'), ('>Zones</a>', '>Zonas</a>'),
         ],
-        "title": "Proinstal Empordà | Reformas e instalaciones en el Empordà",
-        "desc": "Proinstal Empordà: reformas, instalaciones, electricidad, fontanería, placas solares, aire acondicionado, carpintería y pérgolas en el Alt y Baix Empordà. Presupuesto gratis.",
-        "og_desc": "Reformas, electricidad, fontanería, climatización, placas solares, carpintería y pérgolas en el Alt y Baix Empordà.",
-        "tw": "Un solo equipo para reformas e instalaciones en el Empordà.",
+        "title": "Reformas e instalaciones en el Empordà | Proinstal",
+        "desc": "Reformas integrales, electricidad, fontanería y climatización en el Alt y el Baix Empordà. Trabajamos en Roses y Empuriabrava. Pide presupuesto por WhatsApp.",
+        "og_desc": "Reformas integrales, electricidad, fontanería y climatización en el Alt y el Baix Empordà. Trabajamos en Roses y Empuriabrava. Pide presupuesto por WhatsApp.",
+        "tw": "Reformas integrales, electricidad, fontanería y climatización en el Alt y el Baix Empordà. Trabajamos en Roses y Empuriabrava. Pide presupuesto por WhatsApp.",
     },
     "fr": {
         "cos": [
@@ -350,10 +350,10 @@ PORTADA = {
             ('alt="Abans"', 'alt="Avant"'), ('alt="Després"', 'alt="Après"'),
             ('>📞 Trucar</a>', '>📞 Appeler</a>'), ('>Privacitat</a>', '>Confidentialité</a>'),
         ],
-        "title": "Proinstal Empordà | Rénovation et installations sur la Costa Brava (Espagne)",
-        "desc": "Entreprise de rénovation et d’installations dans l’Empordà, Costa Brava (Espagne) : plomberie, électricité, climatisation, panneaux solaires, menuiserie et pergolas à Roses, Empuriabrava et L’Escala. On parle français.",
-        "og_desc": "Rénovation, plomberie, électricité, climatisation, panneaux solaires et pergolas sur la Costa Brava. On parle français.",
-        "tw": "Une seule équipe pour vos travaux sur la Costa Brava.",
+        "title": "Rénovation sur la Costa Brava | Proinstal Empordà",
+        "desc": "Vous rénovez à Roses ou à Empuriabrava ? Une seule équipe pour les travaux, la plomberie, l’électricité et la climatisation. Demandez un devis en français.",
+        "og_desc": "Vous rénovez à Roses ou à Empuriabrava ? Une seule équipe pour les travaux, la plomberie, l’électricité et la climatisation. Demandez un devis en français.",
+        "tw": "Vous rénovez à Roses ou à Empuriabrava ? Une seule équipe pour les travaux, la plomberie, l’électricité et la climatisation. Demandez un devis en français.",
     },
 }
 
@@ -417,14 +417,14 @@ def portada(lang, index):
     cos = bloc_enllacos(lang, cos)
     for vell, nou in [
         ('<html lang="ca">', f'<html lang="{lang}">'),
-        ('<meta name="description" content="Reformes, instal·lacions i reparacions per a particulars, comunitats i locals a l’Alt i Baix Empordà. Un sol equip per coordinar els treballs."/>', f'<meta name="description" content="{e(txt["desc"])}"/>'),
+        ('<meta name="description" content="Reformes integrals, electricitat, fontaneria i climatització a l’Alt i el Baix Empordà. Treballem a Roses i Empuriabrava. Demana pressupost per WhatsApp."/>', f'<meta name="description" content="{e(txt["desc"])}"/>'),
         ("<title>Reformes i instal·lacions a l’Empordà | Proinstal</title>", f"<title>{e(txt['title'])}</title>"),
         ('<link rel="canonical" href="https://proinstalemporda.com/"/>', f'<link rel="canonical" href="https://proinstalemporda.com/{lang}/"/>'),
         ('content="ca_ES"', f'content="{UI[lang]["locale"]}"'),
         ('content="Reformes i instal·lacions a l’Empordà | Proinstal"', f'content="{e(txt["title"])}"'),
-        ('<meta property="og:description" content="Reformes, instal·lacions i reparacions per a particulars, comunitats i locals a l’Alt i Baix Empordà. Un sol equip per coordinar els treballs."/>', f'<meta property="og:description" content="{e(txt["og_desc"])}"/>'),
+        ('<meta property="og:description" content="Reformes integrals, electricitat, fontaneria i climatització a l’Alt i el Baix Empordà. Treballem a Roses i Empuriabrava. Demana pressupost per WhatsApp."/>', f'<meta property="og:description" content="{e(txt["og_desc"])}"/>'),
         ('<meta property="og:url" content="https://proinstalemporda.com/"/>', f'<meta property="og:url" content="https://proinstalemporda.com/{lang}/"/>'),
-        ('<meta name="twitter:description" content="Reformes, instal·lacions i reparacions per a particulars, comunitats i locals a l’Alt i Baix Empordà. Un sol equip per coordinar els treballs."/>', f'<meta name="twitter:description" content="{e(txt["tw"])}"/>'),
+        ('<meta name="twitter:description" content="Reformes integrals, electricitat, fontaneria i climatització a l’Alt i el Baix Empordà. Treballem a Roses i Empuriabrava. Demana pressupost per WhatsApp."/>', f'<meta name="twitter:description" content="{e(txt["tw"])}"/>'),
     ]:
         cap = substitueix(cap, vell, nou)
     return cap + "<body>" + cos + "<script>\nvar I=" + script
