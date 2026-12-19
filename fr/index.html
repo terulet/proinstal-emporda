@@ -26,7 +26,8 @@
 <meta name="twitter:image" content="https://proinstalemporda.com/hero-portada/hero-reformas-instalaciones-01.jpg"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <script src="/assets/analytics-config.js"></script>
 <script defer src="/assets/analytics.js?v=20261124-destins"></script>
 <script type="application/ld+json">
@@ -236,8 +237,51 @@ footer a:hover{color:var(--o)}
 .bp,.np,.bbt.ac,.bbt:hover,.bld{background:var(--od)}
 .intro .sc,#serveis .sc{color:var(--od)}
 @media(max-width:600px){.hk h1{font-size:clamp(1.9rem,8.2vw,2.9rem);overflow-wrap:anywhere}.tt{font-size:clamp(1.65rem,7.7vw,2.2rem);overflow-wrap:anywhere}}
+/* BEGIN contact-phones.css */
+.call-info {
+  margin-top: 1rem;
+  color: #fff;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.call-info small {
+  display: block;
+  color: #e0dad5;
+  font-size: .9em;
+}
+
+.call-numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+}
+
+.call-numbers a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  font-variant-numeric: tabular-nums;
+}
+
+.call-numbers a:hover,
+.call-numbers a:focus-visible {
+  color: #ffd1b0;
+}
+
+.service-details {
+  scroll-margin-top: 82px;
+}
+
+.service-details h2 {
+  font-size: clamp(1.7rem, 4.5vw, 3rem);
+}
+/* END contact-phones.css */
 </style>
-<link rel="stylesheet" href="/assets/contact-phones.css">
 <script defer src="/assets/contact-phones.js"></script>
 </head>
 <body>

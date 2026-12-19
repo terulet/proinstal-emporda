@@ -384,6 +384,17 @@ def bloc_enllacos(lang, text):
 
 def portada_catala():
     index = bloc_enllacos("ca", (ARREL / "index.html").read_text(encoding="utf8"))
+    # The source CSS remains shared by the generated service pages.
+    # Refresh the inline copy when generating homepages.
+    contact_begin = "/* BEGIN contact-phones.css */"
+    contact_end = "/* END contact-phones.css */"
+    if contact_begin in index:
+        start = index.index(contact_begin) + len(contact_begin)
+        end = index.index(contact_end, start)
+        contact = (ARREL / "assets/contact-phones.css").read_text(encoding="utf8").strip()
+        if "</style" in contact.lower() or "@import" in contact.lower():
+            raise ValueError("Invalid inline homepage contact styles")
+        index = index[:start] + "\n" + contact + "\n" + index[end:]
     (ARREL / "index.html").write_text(index, encoding="utf8")
     return index
 
