@@ -455,7 +455,6 @@ def sitemap():
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(s)}"/>' for l, s in grup.items())
         for s in grup.values():
             files.append(f"  <url><loc>{url(s)}</loc><lastmod>{AVUI}</lastmod>{alt}</url>")
-    files.append(f"  <url><loc>{url('privacitat.html')}</loc><lastmod>{AVUI}</lastmod></url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(files) + "\n</urlset>\n")
@@ -501,7 +500,7 @@ def main():
         (ARREL / lang / "index.html").write_text(portada(lang, index), encoding="utf8")
     (ARREL / "sitemap.xml").write_text(sitemap(), encoding="utf8")
     (ARREL / "llms.txt").write_text(llms(), encoding="utf8")
-    print(f"{n} pàgines de servei i zona, 3 portades, {sum(len(g) for g in grups()) + 1} URL al sitemap")
+    print(f"{n} pàgines de servei i zona, 3 portades, {sum(len(g) for g in grups())} URL al sitemap")
 
 
 if __name__ == "__main__":
