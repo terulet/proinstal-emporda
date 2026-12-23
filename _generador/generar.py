@@ -165,6 +165,19 @@ def peu(lang):
             f'<div class="wrap fnote">© {date.today().year} {e(u["empresa"])}</div></footer>')
 
 
+def mides(src):
+    """Width and height of a local JPEG or PNG, so the browser reserves the space while it loads."""
+    data = (ARREL / src.lstrip("/")).read_bytes()
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        ample, alt = int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    else:
+        i = 2
+        while not (0xC0 <= data[i + 1] <= 0xCF and data[i + 1] not in (0xC4, 0xC8, 0xCC)):
+            i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
+        alt, ample = int.from_bytes(data[i + 5:i + 7], "big"), int.from_bytes(data[i + 7:i + 9], "big")
+    return f' width="{ample}" height="{alt}" decoding="async"'
+
+
 def abans_despres(lang, claus, intro=""):
     if not claus:
         return ""
@@ -173,8 +186,8 @@ def abans_despres(lang, claus, intro=""):
     for c in claus:
         a, b, ca, es = PARELLES[c]
         peu = {"ca": ca, "es": es, "fr": PEUS_FR[c]}[lang]
-        fitxes.append(f'<figure class="ad"><div class="ad2"><div><img src="{a}" alt="{e(u["abans"] + ": " + peu)}" loading="lazy"><span>{u["abans"]}</span></div>'
-                      f'<div><img src="{b}" alt="{e(u["despres"] + ": " + peu)}" loading="lazy"><span class="d">{u["despres"]}</span></div></div>'
+        fitxes.append(f'<figure class="ad"><div class="ad2"><div><img src="{a}" alt="{e(u["abans"] + ": " + peu)}" loading="lazy"{mides(a)}><span>{u["abans"]}</span></div>'
+                      f'<div><img src="{b}" alt="{e(u["despres"] + ": " + peu)}" loading="lazy"{mides(b)}><span class="d">{u["despres"]}</span></div></div>'
                       f'<figcaption>{e(peu)}</figcaption></figure>')
     intro_html = f'<p class="lead">{e(intro)}</p>' if intro else ""
     return (f'<section class="abdes"><div class="wrap"><div class="eyebrow">{u["ad_e"]}</div><h2>{u["ad_h"]}</h2>'
@@ -218,7 +231,7 @@ def pagina(lang, d, comu, cos_extra, schema_principal, molla):
         hero_class += " hero-text"
     side_image = ""
     if comu["img"]:
-        side_image = f'<img src="{comu["img"]}" alt="{e(d["alt"])}" loading="lazy">'
+        side_image = f'<img src="{comu["img"]}" alt="{e(d["alt"])}" loading="lazy"{mides(comu["img"])}>'
         if comu["id"] in ILLUSTRACIONS:
             side_image = (f'<figure class="service-illustration">{side_image}'
                           f'<figcaption>{u["illustration"]}</figcaption></figure>')
@@ -399,6 +412,9 @@ def portada_catala():
     return index
 
 
+NOMS = {"es": "🇪🇸 Castellano", "fr": "🇫🇷 Français"}
+
+
 def portada(lang, index):
     t = llegeix_diccionari(index, lang)
     txt = PORTADA[lang]
@@ -414,8 +430,8 @@ def portada(lang, index):
         cos = cos.replace(f'href="/{it["ca"]["slug"]}', f'href="/{it[lang]["slug"]}')
     for vell, nou in txt["cos"] + [
         ('<button class="lb" id="lBtn">🌐 CA ▾</button>', f'<button class="lb" id="lBtn">🌐 {lang.upper()} ▾</button>'),
-        ('<div class="lo ac" onclick="sL(\'ca\')">', '<div class="lo" onclick="location.href=\'/\'">'),
-        (f'<div class="lo" onclick="location.href=\'/{lang}/\'">', f'<div class="lo ac" onclick="sL(\'{lang}\')">'),
+        ('<div class="lo ac" onclick="sL(\'ca\')">🇪🇸 Català</div>', '<a class="lo" href="/" hreflang="ca">🇪🇸 Català</a>'),
+        (f'<a class="lo" href="/{lang}/" hreflang="{lang}">{NOMS[lang]}</a>', f'<div class="lo ac" onclick="sL(\'{lang}\')">{NOMS[lang]}</div>'),
         ('<a href="/" class="lw">', f'<a href="/{lang}/" class="lw">'),
         (f'?text={llegeix_diccionari(index, "ca")["wa"]}', f'?text={t["wa"]}'),
     ]:
