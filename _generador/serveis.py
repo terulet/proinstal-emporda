@@ -25,7 +25,7 @@ SERVEIS = [
    ["Qui s’encarrega dels permisos?", "T’indiquem quin tràmit demana l’ajuntament per a la teva obra, comunicació prèvia o llicència, i t’ajudem a preparar-lo abans de començar."],
    ["Puc fer la reforma si no visc a l’Empordà?", "Sí. Treballem amb segones residències: t’enviem fotos i informes de l’avanç i un sol responsable et respon en català, castellà, francès, anglès o alemany."],
    ["Feu també reformes parcials?", "Sí. Podem fer només el bany, la cuina, el terra o la instal·lació elèctrica, o una reforma per fases si prefereixes repartir l’obra."]],
-  "cta_h": "Parlem de la teva reforma?", "cta_p": "Indica’ns el municipi, el tipus d’espai i què vols canviar. Et respondrem per valorar una visita.", "wa": "Hola Proinstal Empordà, vull demanar pressupost per a una reforma"
+  "cta_h": "Parlem de la teva reforma?", "cta_p": "Indica’ns el municipi, el tipus d’espai i què vols canviar. Et respondrem per valorar una visita.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull demanar pressupost per a una reforma"
  },
  "es": {
   "slug": "es/servicios/reformas-integrales-emporda.html", "nom": "Reformas integrales",
@@ -46,7 +46,7 @@ SERVEIS = [
    ["¿Quién se encarga de los permisos?", "Te indicamos qué trámite pide el ayuntamiento para tu obra, comunicación previa o licencia, y te ayudamos a prepararlo antes de empezar."],
    ["¿Puedo hacer la reforma si no vivo en el Empordà?", "Sí. Trabajamos con segundas residencias: te enviamos fotos e informes del avance y un solo responsable te atiende en castellano, catalán, francés, inglés o alemán."],
    ["¿Hacéis también reformas parciales?", "Sí. Podemos hacer solo el baño, la cocina, el suelo o la instalación eléctrica, o una reforma por fases si prefieres repartir la obra."]],
-  "cta_h": "¿Hablamos de tu reforma?", "cta_p": "Dinos el municipio, el tipo de espacio y qué quieres cambiar. Te responderemos para valorar una visita.", "wa": "Hola Proinstal Empordà, quiero pedir presupuesto para una reforma"
+  "cta_h": "¿Hablamos de tu reforma?", "cta_p": "Dinos el municipio, el tipo de espacio y qué quieres cambiar. Te responderemos para valorar una visita.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero pedir presupuesto para una reforma"
  }
 },
 {
@@ -69,7 +69,7 @@ SERVEIS = [
    ["Cal arquitecte per a una ampliació?", "Normalment sí: una ampliació necessita projecte i llicència d’obres. Si no en teniu, us orientem perquè el projecte i l’obra vagin coordinats."],
    ["Treballeu a Figueres, Roses i Empuriabrava?", "Sí, i a tot l’Alt Empordà i bona part del Baix Empordà. Sortim de Vilajuïga."],
    ["La visita i el pressupost tenen cost?", "No. Visitem l’obra i us donem un pressupost detallat per partides sense compromís."]],
-  "cta_h": "Tens una obra en ment?", "cta_p": "Explica’ns què vols construir, on i si ja tens projecte. Et respondrem per valorar una visita.", "wa": "Hola Proinstal Empordà, vull pressupost per a una obra"
+  "cta_h": "Tens una obra en ment?", "cta_p": "Explica’ns què vols construir, on i si ja tens projecte. Et respondrem per valorar una visita.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull pressupost per a una obra"
  },
  "es": {
   "slug": "es/servicios/construccion-emporda.html", "nom": "Construcción y obra",
@@ -88,7 +88,7 @@ SERVEIS = [
    ["¿Hace falta arquitecto para una ampliación?", "Normalmente sí: una ampliación necesita proyecto y licencia de obras. Si no tienes, te orientamos para que el proyecto y la obra vayan coordinados."],
    ["¿Trabajáis en Figueres, Roses y Empuriabrava?", "Sí, y en todo el Alt Empordà y buena parte del Baix Empordà. Salimos de Vilajuïga."],
    ["¿La visita y el presupuesto tienen coste?", "No. Visitamos la obra y te damos un presupuesto detallado por partidas sin compromiso."]],
-  "cta_h": "¿Tienes una obra en mente?", "cta_p": "Cuéntanos qué quieres construir, dónde y si ya tienes proyecto. Te responderemos para valorar una visita.", "wa": "Hola Proinstal Empordà, quiero presupuesto para una obra"
+  "cta_h": "¿Tienes una obra en mente?", "cta_p": "Cuéntanos qué quieres construir, dónde y si ya tienes proyecto. Te responderemos para valorar una visita.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero presupuesto para una obra"
  }
 },
 {
@@ -111,7 +111,7 @@ SERVEIS = [
    ["Rehabiliteu masies?", "Sí. Fem la part d’obra, coberta, humitats, instal·lacions i acabats, i ens coordinem amb l’arquitecte quan l’obra en necessita."],
    ["Treballeu per a comunitats de veïns?", "Sí. Façanes, terrats i elements comuns, coordinats amb l’administrador de la finca."],
    ["Com es comença?", "Amb una visita per revisar l’estat de l’edifici. Després et donem un pressupost per fases perquè puguis decidir per on començar."]],
-  "cta_h": "Tens una casa per rehabilitar?", "cta_p": "Envia’ns fotos de la façana o de la casa i el municipi. Et proposarem una visita.", "wa": "Hola Proinstal Empordà, vull rehabilitar una casa"
+  "cta_h": "Tens una casa per rehabilitar?", "cta_p": "Envia’ns fotos de la façana o de la casa i el municipi. Et proposarem una visita.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull rehabilitar una casa"
  },
  "es": {
   "slug": "es/servicios/rehabilitacion-casas-fachadas-emporda.html", "nom": "Rehabilitación de casas y fachadas",
@@ -130,7 +130,7 @@ SERVEIS = [
    ["¿Rehabilitáis masías?", "Sí. Hacemos la obra, la cubierta, las humedades, las instalaciones y los acabados, y nos coordinamos con el arquitecto cuando la obra lo necesita."],
    ["¿Trabajáis para comunidades de vecinos?", "Sí. Fachadas, azoteas y elementos comunes, coordinados con el administrador de la finca."],
    ["¿Cómo se empieza?", "Con una visita para revisar el estado del edificio. Después te damos un presupuesto por fases para que decidas por dónde empezar."]],
-  "cta_h": "¿Tienes una casa para rehabilitar?", "cta_p": "Envíanos fotos de la fachada o de la casa y el municipio. Te propondremos una visita.", "wa": "Hola Proinstal Empordà, quiero rehabilitar una casa"
+  "cta_h": "¿Tienes una casa para rehabilitar?", "cta_p": "Envíanos fotos de la fachada o de la casa y el municipio. Te propondremos una visita.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero rehabilitar una casa"
  }
 },
 {
@@ -154,7 +154,7 @@ SERVEIS = [
    ["Es pot canviar la banyera per un plat de dutxa sense fer obra a tot el bany?", "Sí. Retirem la banyera, adaptem el desguàs, col·loquem el plat i la mampara i reparem el revestiment de la zona."],
    ["Quant costa reformar un bany?", "Depèn dels metres, dels materials i de l’estat de les canonades. Fem una visita gratuïta i et donem un pressupost tancat per partides."],
    ["Us encarregueu dels materials?", "Sí, si vols. Et proposem opcions de sanitaris, rajola i mobles, o fem servir els que triïs tu."]],
-  "cta_h": "Vols renovar el bany?", "cta_p": "Envia’ns fotos del bany actual i una idea del que vols. Et proposarem una visita.", "wa": "Hola Proinstal Empordà, vull reformar un bany"
+  "cta_h": "Vols renovar el bany?", "cta_p": "Envia’ns fotos del bany actual i una idea del que vols. Et proposarem una visita.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull reformar un bany"
  },
  "es": {
   "slug": "es/servicios/reforma-banos-emporda.html", "nom": "Reforma de baños",
@@ -174,7 +174,7 @@ SERVEIS = [
    ["¿Se puede cambiar la bañera por un plato de ducha sin reformar todo el baño?", "Sí. Retiramos la bañera, adaptamos el desagüe, colocamos el plato y la mampara y reparamos el revestimiento de la zona."],
    ["¿Cuánto cuesta reformar un baño?", "Depende de los metros, de los materiales y del estado de las tuberías. Hacemos una visita gratuita y te damos un presupuesto cerrado por partidas."],
    ["¿Os encargáis de los materiales?", "Sí, si quieres. Te proponemos opciones de sanitarios, azulejo y muebles, o usamos los que elijas tú."]],
-  "cta_h": "¿Quieres renovar el baño?", "cta_p": "Envíanos fotos del baño actual y una idea de lo que quieres. Te propondremos una visita.", "wa": "Hola Proinstal Empordà, quiero reformar un baño"
+  "cta_h": "¿Quieres renovar el baño?", "cta_p": "Envíanos fotos del baño actual y una idea de lo que quieres. Te propondremos una visita.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero reformar un baño"
  }
 },
 {
@@ -198,7 +198,7 @@ SERVEIS = [
    ["Cal canviar la instal·lació elèctrica per posar inducció?", "Moltes vegades sí: una placa d’inducció necessita un circuit propi. Ho revisem a la visita i t’ho diem abans del pressupost."],
    ["Feu cuines a mida?", "Sí. Fem mobles a mida i també muntem mobles de fàbrica si ja els tens triats."],
    ["Podeu fer una cuina a la terrassa?", "Sí. Fem cuines d’exterior amb presa d’aigua, llum i materials que aguanten el sol i la salinitat."]],
-  "cta_h": "Vols una cuina nova?", "cta_p": "Envia’ns fotos i mides aproximades de la cuina actual i t’explicarem com ho faríem.", "wa": "Hola Proinstal Empordà, vull reformar la cuina"
+  "cta_h": "Vols una cuina nova?", "cta_p": "Envia’ns fotos i mides aproximades de la cuina actual i t’explicarem com ho faríem.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull reformar la cuina"
  },
  "es": {
   "slug": "es/servicios/reforma-cocinas-emporda.html", "nom": "Reforma de cocinas",
@@ -218,7 +218,7 @@ SERVEIS = [
    ["¿Hay que cambiar la instalación eléctrica para poner inducción?", "Muchas veces sí: una placa de inducción necesita un circuito propio. Lo revisamos en la visita y te lo decimos antes del presupuesto."],
    ["¿Hacéis cocinas a medida?", "Sí. Hacemos muebles a medida y también montamos muebles de fábrica si ya los tienes elegidos."],
    ["¿Podéis hacer una cocina en la terraza?", "Sí. Hacemos cocinas de exterior con toma de agua, luz y materiales que aguantan el sol y la salinidad."]],
-  "cta_h": "¿Quieres una cocina nueva?", "cta_p": "Envíanos fotos y medidas aproximadas de la cocina actual y te explicaremos cómo lo haríamos.", "wa": "Hola Proinstal Empordà, quiero reformar la cocina"
+  "cta_h": "¿Quieres una cocina nueva?", "cta_p": "Envíanos fotos y medidas aproximadas de la cocina actual y te explicaremos cómo lo haríamos.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero reformar la cocina"
  }
 },
 {
@@ -242,7 +242,7 @@ SERVEIS = [
    ["Què faig si tinc una fuita d’aigua?", "Tanca la clau de pas general i envia’ns una foto per WhatsApp amb el lloc de la fuita. Et direm com seguir i quan podem venir."],
    ["Canvieu termos elèctrics i calderes?", "Sí. Retirem l’aparell vell, adaptem les connexions i deixem el nou funcionant. També et podem proposar aerotèrmia per a l’aigua calenta."],
    ["Renoveu canonades velles de plom o ferro?", "Sí. En cases antigues és habitual trobar trams vells que perden pressió o tenen fuites; els substituïm per material actual, sovint aprofitant una reforma."]],
-  "cta_h": "Necessites un lampista a l’Empordà?", "cta_p": "Envia’ns una foto o explica’ns el problema, el municipi i la urgència de la intervenció.", "wa": "Hola Proinstal Empordà, necessito un lampista"
+  "cta_h": "Necessites un lampista a l’Empordà?", "cta_p": "Envia’ns una foto o explica’ns el problema, el municipi i la urgència de la intervenció.", "wa": "Hola Proinstal Empordà, us escric des del web. Necessito un lampista"
  },
  "es": {
   "slug": "es/servicios/fontaneria-emporda.html", "nom": "Fontanería",
@@ -261,7 +261,7 @@ SERVEIS = [
    ["¿Qué hago si tengo una fuga de agua?", "Cierra la llave de paso general y envíanos una foto por WhatsApp con el sitio de la fuga. Te diremos cómo seguir y cuándo podemos venir."],
    ["¿Cambiáis termos eléctricos y calderas?", "Sí. Retiramos el aparato viejo, adaptamos las conexiones y dejamos el nuevo funcionando. También te podemos proponer aerotermia para el agua caliente."],
    ["¿Renováis tuberías viejas de plomo o hierro?", "Sí. En casas antiguas es habitual encontrar tramos viejos que pierden presión o tienen fugas; los sustituimos por material actual, a menudo aprovechando una reforma."]],
-  "cta_h": "¿Necesitas un fontanero en el Empordà?", "cta_p": "Envíanos una foto o cuéntanos el problema, el municipio y la urgencia.", "wa": "Hola Proinstal Empordà, necesito un fontanero"
+  "cta_h": "¿Necesitas un fontanero en el Empordà?", "cta_p": "Envíanos una foto o cuéntanos el problema, el municipio y la urgencia.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Necesito un fontanero"
  }
 },
 {
@@ -290,7 +290,7 @@ SERVEIS = [
    ["Cal renovar la instal·lació d’una casa antiga?", "Si té cables sense terra, un quadre antic o pocs circuits, sí que és recomanable. Primer la revisem i et diem què és urgent i què pot esperar."],
    ["Instal·leu punts de càrrega per a cotxe elèctric?", "Sí. Revisem la potència contractada i el quadre, i fem el circuit fins al garatge o la plaça d’aparcament."],
    ["Feu també l’aire condicionat i les plaques solars?", "Sí, amb el mateix equip. Tenim pàgines pròpies per a l’aire condicionat, l’aerotèrmia i les plaques solars."]],
-  "cta_h": "Necessites un electricista?", "cta_p": "Per demanar pressupost, indica el municipi, el tipus d’immoble i què cal reparar o instal·lar. Si és una avaria, explica quan passa i quina zona afecta. Atenem de dilluns a divendres, de 8 a 18 h.", "cta_phone": True, "wa": "Hola Proinstal Empordà, necessito un electricista"
+  "cta_h": "Necessites un electricista?", "cta_p": "Per demanar pressupost, indica el municipi, el tipus d’immoble i què cal reparar o instal·lar. Si és una avaria, explica quan passa i quina zona afecta. Atenem de dilluns a divendres, de 8 a 18 h.", "cta_phone": True, "wa": "Hola Proinstal Empordà, us escric des del web. Necessito un electricista"
  },
  "es": {
   "sections": [
@@ -313,7 +313,7 @@ SERVEIS = [
    ["¿Hay que renovar la instalación de una casa antigua?", "Si tiene cables sin toma de tierra, un cuadro antiguo o pocos circuitos, es recomendable. Primero la revisamos y te decimos qué es urgente y qué puede esperar."],
    ["¿Instaláis puntos de carga para coche eléctrico?", "Sí. Revisamos la potencia contratada y el cuadro, y hacemos el circuito hasta el garaje o la plaza de aparcamiento."],
    ["¿Hacéis también el aire acondicionado y las placas solares?", "Sí, con el mismo equipo. Tenemos páginas propias para el aire acondicionado, la aerotermia y las placas solares."]],
-  "cta_h": "¿Necesitas un electricista?", "cta_p": "Cuéntanos la avería o la instalación que quieres hacer y el municipio. Te responderemos enseguida.", "wa": "Hola Proinstal Empordà, necesito un electricista"
+  "cta_h": "¿Necesitas un electricista?", "cta_p": "Cuéntanos la avería o la instalación que quieres hacer y el municipio. Te responderemos enseguida.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Necesito un electricista"
  }
 },
 {
@@ -343,7 +343,7 @@ SERVEIS = [
    ["L’aire condicionat també serveix per escalfar?", "Sí. Les bombes de calor fan fred a l’estiu i calor a l’hivern, i a la costa de l’Empordà són una manera eficient d’escalfar la casa."],
    ["Com afecta la tramuntana i la salinitat a la màquina exterior?", "La màquina ha d’anar ben fixada i, a primera línia de mar, convé protegir-la i netejar-la més sovint. Ho tenim en compte a l’hora d’ubicar-la."],
    ["Quan s’ha de fer el manteniment?", "Una vegada l’any, idealment a la primavera, abans que comenci la calor i que tothom en necessiti."]],
-  "cta_h": "Vols instal·lar o reparar l’aire condicionat?", "cta_p": "Digues-nos quantes estances vols climatitzar, el municipi i si tens un equip antic.", "wa": "Hola Proinstal Empordà, vull informació sobre aire condicionat"
+  "cta_h": "Vols instal·lar o reparar l’aire condicionat?", "cta_p": "Digues-nos quantes estances vols climatitzar, el municipi i si tens un equip antic.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull informació sobre aire condicionat"
  },
  "es": {
   "sections": [
@@ -367,7 +367,7 @@ SERVEIS = [
    ["¿El aire acondicionado también sirve para calentar?", "Sí. Las bombas de calor dan frío en verano y calor en invierno, y en la costa del Empordà son una forma eficiente de calentar la casa."],
    ["¿Cómo afectan la tramontana y la salinidad a la máquina exterior?", "La máquina debe ir bien fijada y, en primera línea de mar, conviene protegerla y limpiarla más a menudo. Lo tenemos en cuenta al ubicarla."],
    ["¿Cuándo hay que hacer el mantenimiento?", "Una vez al año, idealmente en primavera, antes de que empiece el calor y lo necesite todo el mundo."]],
-  "cta_h": "¿Quieres instalar o reparar el aire acondicionado?", "cta_p": "Dinos cuántas estancias quieres climatizar, el municipio y si tienes un equipo antiguo.", "wa": "Hola Proinstal Empordà, quiero información sobre aire acondicionado"
+  "cta_h": "¿Quieres instalar o reparar el aire acondicionado?", "cta_p": "Dinos cuántas estancias quieres climatizar, el municipio y si tienes un equipo antiguo.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero información sobre aire acondicionado"
  }
 },
 {
@@ -390,7 +390,7 @@ SERVEIS = [
    ["Hi ha ajudes per instal·lar aerotèrmia?", "De vegades hi ha subvencions o deduccions fiscals vigents. T’informem de les que hi hagi en el moment de fer el pressupost."],
    ["Quant espai necessita?", "Una màquina exterior, semblant a la d’un aire condicionat, i normalment un dipòsit d’aigua calenta a l’interior. Busquem la ubicació que menys molesti."],
    ["Es pot combinar amb plaques solars?", "Sí, i és la combinació que més rendeix: les plaques produeixen l’electricitat que fa servir l’aerotèrmia durant el dia."]],
-  "cta_h": "Vols passar a l’aerotèrmia?", "cta_p": "Explica’ns quin sistema tens ara, els metres de la casa i el municipi.", "wa": "Hola Proinstal Empordà, vull informació sobre aerotèrmia"
+  "cta_h": "Vols passar a l’aerotèrmia?", "cta_p": "Explica’ns quin sistema tens ara, els metres de la casa i el municipi.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull informació sobre aerotèrmia"
  },
  "es": {
   "slug": "es/servicios/aerotermia-emporda.html", "nom": "Aerotermia",
@@ -409,7 +409,7 @@ SERVEIS = [
    ["¿Hay ayudas para instalar aerotermia?", "A veces hay subvenciones o deducciones fiscales vigentes. Te informamos de las que haya en el momento de hacer el presupuesto."],
    ["¿Cuánto espacio necesita?", "Una máquina exterior, parecida a la de un aire acondicionado, y normalmente un depósito de agua caliente en el interior. Buscamos la ubicación que menos moleste."],
    ["¿Se puede combinar con placas solares?", "Sí, y es la combinación que más rinde: las placas producen la electricidad que usa la aerotermia durante el día."]],
-  "cta_h": "¿Quieres pasarte a la aerotermia?", "cta_p": "Cuéntanos qué sistema tienes ahora, los metros de la casa y el municipio.", "wa": "Hola Proinstal Empordà, quiero información sobre aerotermia"
+  "cta_h": "¿Quieres pasarte a la aerotermia?", "cta_p": "Cuéntanos qué sistema tienes ahora, los metros de la casa y el municipio.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero información sobre aerotermia"
  }
 },
 {
@@ -432,7 +432,7 @@ SERVEIS = [
    ["Val la pena posar bateries?", "Si a casa hi ha poca gent durant el dia, una bateria aprofita més l’energia produïda. A les segones residències sovint no compensa. T’ho calculem amb el teu consum."],
    ["Les plaques aguanten la tramuntana?", "Sí, si l’estructura i els ancoratges estan pensats per al vent de la zona. És una de les coses que revisem a la coberta."],
    ["Hi ha ajudes o bonificacions?", "Hi pot haver subvencions, deduccions a l’IRPF o bonificacions municipals a l’IBI segons el moment i l’ajuntament. T’informem de les vigents."]],
-  "cta_h": "Vols valorar l’autoconsum?", "cta_p": "Indica’ns el municipi i el tipus d’immoble. Prepararem les preguntes necessàries per estudiar el projecte.", "wa": "Hola Proinstal Empordà, vull un estudi de plaques solars"
+  "cta_h": "Vols valorar l’autoconsum?", "cta_p": "Indica’ns el municipi i el tipus d’immoble. Prepararem les preguntes necessàries per estudiar el projecte.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull un estudi de plaques solars"
  },
  "es": {
   "slug": "es/servicios/placas-solares-emporda.html", "nom": "Placas solares",
@@ -451,7 +451,7 @@ SERVEIS = [
    ["¿Vale la pena poner baterías?", "Si en casa hay poca gente durante el día, una batería aprovecha más la energía producida. En segundas residencias a menudo no compensa. Te lo calculamos con tu consumo."],
    ["¿Las placas aguantan la tramontana?", "Sí, si la estructura y los anclajes están pensados para el viento de la zona. Es una de las cosas que revisamos en la cubierta."],
    ["¿Hay ayudas o bonificaciones?", "Puede haber subvenciones, deducciones en el IRPF o bonificaciones municipales en el IBI según el momento y el ayuntamiento. Te informamos de las vigentes."]],
-  "cta_h": "¿Quieres valorar el autoconsumo?", "cta_p": "Dinos el municipio y el tipo de inmueble. Prepararemos las preguntas necesarias para estudiar el proyecto.", "wa": "Hola Proinstal Empordà, quiero un estudio de placas solares"
+  "cta_h": "¿Quieres valorar el autoconsumo?", "cta_p": "Dinos el municipio y el tipo de inmueble. Prepararemos las preguntas necesarias para estudiar el proyecto.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero un estudio de placas solares"
  }
 },
 {
@@ -475,7 +475,7 @@ SERVEIS = [
    ["Cal permís de l’ajuntament per posar una pèrgola?", "Depèn del municipi i de la mida. Sovint n’hi ha prou amb una comunicació prèvia, però en alguns casos cal llicència. Ho comprovem amb l’ajuntament abans de començar."],
    ["Quant costa una pèrgola bioclimàtica?", "Depèn de les mides, de si és adossada o autoportant i dels extres: llums, motor, tancaments laterals. Després de prendre mides et donem el pressupost tancat."],
    ["Feu també tarimes de fusta per a la terrassa?", "Sí. Fem tarimes de fusta tropical o composite, i paviments ceràmics per a exterior."]],
-  "cta_h": "Vols transformar la terrassa?", "cta_p": "Envia’ns fotos, mides aproximades i el municipi. T’ajudarem a definir el següent pas.", "wa": "Hola Proinstal Empordà, vull informació sobre una pèrgola"
+  "cta_h": "Vols transformar la terrassa?", "cta_p": "Envia’ns fotos, mides aproximades i el municipi. T’ajudarem a definir el següent pas.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull informació sobre una pèrgola"
  },
  "es": {
   "slug": "es/servicios/pergolas-exteriores-emporda.html", "nom": "Pérgolas y exteriores",
@@ -495,7 +495,7 @@ SERVEIS = [
    ["¿Hace falta permiso del ayuntamiento para poner una pérgola?", "Depende del municipio y del tamaño. A menudo basta con una comunicación previa, pero en algunos casos hace falta licencia. Lo comprobamos con el ayuntamiento antes de empezar."],
    ["¿Cuánto cuesta una pérgola bioclimática?", "Depende de las medidas, de si es adosada o autoportante y de los extras: luces, motor, cerramientos laterales. Tras tomar medidas te damos el presupuesto cerrado."],
    ["¿Hacéis también tarimas de madera para la terraza?", "Sí. Hacemos tarimas de madera tropical o composite, y pavimentos cerámicos para exterior."]],
-  "cta_h": "¿Quieres transformar la terraza?", "cta_p": "Envíanos fotos, medidas aproximadas y el municipio. Te ayudaremos a definir el siguiente paso.", "wa": "Hola Proinstal Empordà, quiero información sobre una pérgola"
+  "cta_h": "¿Quieres transformar la terraza?", "cta_p": "Envíanos fotos, medidas aproximadas y el municipio. Te ayudaremos a definir el siguiente paso.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero información sobre una pérgola"
  }
 },
 {
@@ -518,7 +518,7 @@ SERVEIS = [
    ["Quina fusta va millor per a una terrassa a prop del mar?", "Fustes tropicals tractades o composite. Necessiten menys manteniment i aguanten millor el sol i la salinitat que les fustes toves."],
    ["Restaureu porticons i portes antigues?", "Sí. Si la fusta és sana, reparar i tornar a envernissar o pintar sovint és millor opció que substituir."],
    ["Canvieu finestres per millorar l’aïllament?", "Sí. Substituïm finestres antigues per d’altres amb millor tancament i vidre aïllant, en fusta o en altres materials."]],
-  "cta_h": "Necessites un fuster?", "cta_p": "Envia’ns fotos i mides aproximades del que vols fer o reparar.", "wa": "Hola Proinstal Empordà, necessito un treball de fusteria"
+  "cta_h": "Necessites un fuster?", "cta_p": "Envia’ns fotos i mides aproximades del que vols fer o reparar.", "wa": "Hola Proinstal Empordà, us escric des del web. Necessito un treball de fusteria"
  },
  "es": {
   "slug": "es/servicios/carpinteria-emporda.html", "nom": "Carpintería",
@@ -537,7 +537,7 @@ SERVEIS = [
    ["¿Qué madera va mejor para una terraza cerca del mar?", "Maderas tropicales tratadas o composite. Necesitan menos mantenimiento y aguantan mejor el sol y la salinidad que las maderas blandas."],
    ["¿Restauráis contraventanas y puertas antiguas?", "Sí. Si la madera está sana, reparar y volver a barnizar o pintar suele ser mejor opción que sustituir."],
    ["¿Cambiáis ventanas para mejorar el aislamiento?", "Sí. Sustituimos ventanas antiguas por otras con mejor cierre y vidrio aislante, en madera o en otros materiales."]],
-  "cta_h": "¿Necesitas un carpintero?", "cta_p": "Envíanos fotos y medidas aproximadas de lo que quieres hacer o reparar.", "wa": "Hola Proinstal Empordà, necesito un trabajo de carpintería"
+  "cta_h": "¿Necesitas un carpintero?", "cta_p": "Envíanos fotos y medidas aproximadas de lo que quieres hacer o reparar.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Necesito un trabajo de carpintería"
  }
 },
 {
@@ -560,7 +560,7 @@ SERVEIS = [
    ["Per què les cases de costa tenen tantes humitats?", "La proximitat del mar, el nivell freàtic alt en zones com Empuriabrava i els temporals de llevant afavoreixen filtracions i capil·laritat. També hi influeix que moltes cases estiguin tancades i sense ventilar mesos."],
    ["N’hi ha prou amb pintura antihumitat?", "Només si el problema és lleu i de condensació. Si la causa és una filtració o una fuita, la taca torna a sortir. Primer cal tallar l’origen."],
    ["Treballeu amb assegurances?", "Podem preparar l’informe i el pressupost que et demani l’assegurança i fer la reparació un cop aprovada."]],
-  "cta_h": "Vols que valorem la humitat?", "cta_p": "Envia’ns fotos i explica’ns quan va començar i si canvia amb la pluja o l’ús de l’aigua.", "wa": "Hola Proinstal Empordà, tinc un problema d’humitat"
+  "cta_h": "Vols que valorem la humitat?", "cta_p": "Envia’ns fotos i explica’ns quan va començar i si canvia amb la pluja o l’ús de l’aigua.", "wa": "Hola Proinstal Empordà, us escric des del web. Tinc un problema d’humitat"
  },
  "es": {
   "slug": "es/servicios/reparacion-humedades-emporda.html", "nom": "Humedades y reparaciones",
@@ -579,7 +579,7 @@ SERVEIS = [
    ["¿Por qué las casas de costa tienen tantas humedades?", "La cercanía del mar, el nivel freático alto en zonas como Empuriabrava y los temporales de levante favorecen filtraciones y capilaridad. También influye que muchas casas estén cerradas y sin ventilar durante meses."],
    ["¿Basta con pintura antihumedad?", "Solo si el problema es leve y de condensación. Si la causa es una filtración o una fuga, la mancha vuelve a salir. Primero hay que cortar el origen."],
    ["¿Trabajáis con seguros?", "Podemos preparar el informe y el presupuesto que te pida el seguro y hacer la reparación una vez aprobada."]],
-  "cta_h": "¿Quieres que valoremos la humedad?", "cta_p": "Envíanos fotos y cuéntanos cuándo empezó y si cambia con la lluvia o el uso del agua.", "wa": "Hola Proinstal Empordà, tengo un problema de humedad"
+  "cta_h": "¿Quieres que valoremos la humedad?", "cta_p": "Envíanos fotos y cuéntanos cuándo empezó y si cambia con la lluvia o el uso del agua.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Tengo un problema de humedad"
  }
 },
 {
@@ -602,7 +602,7 @@ SERVEIS = [
    ["Cada quant s’ha de revisar una segona residència?", "Com a mínim abans de l’estiu i després de l’hivern. Si la casa està a primera línia o té piscina i jardí, convé fer-ho més sovint."],
    ["Ens podeu posar a punt la casa abans d’arribar?", "Sí. Revisem aigua, electricitat, aire condicionat i tancaments perquè tot funcioni el dia que arribes."],
    ["Atenen en francès, anglès i alemany?", "Sí. A Roses, Empuriabrava i Cadaqués hi ha molts propietaris de fora, i els atenem en francès, anglès o alemany a més de català i castellà."]],
-  "cta_h": "Vols que ens ocupem de la teva casa?", "cta_p": "Digues-nos on és la casa, quan hi vas i què et preocupa. T’explicarem com ho fem.", "wa": "Hola Proinstal Empordà, vull informació sobre el manteniment d’una casa"
+  "cta_h": "Vols que ens ocupem de la teva casa?", "cta_p": "Digues-nos on és la casa, quan hi vas i què et preocupa. T’explicarem com ho fem.", "wa": "Hola Proinstal Empordà, us escric des del web. Vull informació sobre el manteniment d’una casa"
  },
  "es": {
   "slug": "es/servicios/mantenimiento-segundas-residencias-emporda.html", "nom": "Mantenimiento de segundas residencias",
@@ -621,7 +621,7 @@ SERVEIS = [
    ["¿Cada cuánto hay que revisar una segunda residencia?", "Como mínimo antes del verano y después del invierno. Si la casa está en primera línea o tiene piscina y jardín, conviene hacerlo más a menudo."],
    ["¿Podéis poner a punto la casa antes de que lleguemos?", "Sí. Revisamos agua, electricidad, aire acondicionado y cerramientos para que todo funcione el día que llegas."],
    ["¿Atendéis en francés, inglés y alemán?", "Sí. En Roses, Empuriabrava y Cadaqués hay muchos propietarios de fuera, y los atendemos en francés, inglés o alemán además de castellano y catalán."]],
-  "cta_h": "¿Quieres que nos ocupemos de tu casa?", "cta_p": "Dinos dónde está la casa, cuándo vienes y qué te preocupa. Te explicaremos cómo lo hacemos.", "wa": "Hola Proinstal Empordà, quiero información sobre el mantenimiento de una casa"
+  "cta_h": "¿Quieres que nos ocupemos de tu casa?", "cta_p": "Dinos dónde está la casa, cuándo vienes y qué te preocupa. Te explicaremos cómo lo hacemos.", "wa": "Hola Proinstal Empordà, os escribo desde la web. Quiero información sobre el mantenimiento de una casa"
  }
 },
 ]

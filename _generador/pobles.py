@@ -88,7 +88,7 @@ POBLES = [
  'cta_h': 'Vols reformar un habitatge a Roses?',
  'cta_p': 'Explica’ns el tipus d’habitatge, les estances, els treballs desitjats i la data que et convé. '
           'Horari de contacte: de dilluns a divendres, de 8 a 18 h. Dissabtes i diumenges tancat.',
- 'wa': 'Hola Proinstal Empordà, voldria informació per a una reforma a Roses',
+ 'wa': 'Hola Proinstal Empordà, us escric des del web. Voldria informació per a una reforma a Roses',
  'context': [['Consulta els detalls de les ', None],
              ['reformes integrals', 'serveis/reformes-integrals-emporda.html'],
              [', les ', None],
@@ -147,7 +147,7 @@ POBLES = [
  'cta_h': '¿Quieres reformar una vivienda en Roses?',
  'cta_p': 'Cuéntanos el tipo de vivienda, las estancias, los trabajos deseados y la fecha que te conviene. '
           'Horario de contacto: de lunes a viernes, de 8 a 18 h. Sábados y domingos cerrado.',
- 'wa': 'Hola Proinstal Empordà, quisiera información para una reforma en Roses',
+ 'wa': 'Hola Proinstal Empordà, os escribo desde la web. Quisiera información para una reforma en Roses',
  'context': [['Consulta los detalles de las ', None],
              ['reformas integrales', 'es/servicios/reformas-integrales-emporda.html'],
              [', las ', None],
@@ -206,7 +206,7 @@ POBLES = [
  'cta_h': 'Vols reformar un habitatge a Empuriabrava?',
  'cta_p': 'Explica’ns el tipus d’habitatge, les estances, els treballs desitjats i la data que et convé. '
           'Horari de contacte: de dilluns a divendres, de 8 a 18 h. Dissabtes i diumenges tancat.',
- 'wa': 'Hola Proinstal Empordà, voldria informació per a una reforma a Empuriabrava',
+ 'wa': 'Hola Proinstal Empordà, us escric des del web. Voldria informació per a una reforma a Empuriabrava',
  'context': [['Consulta els detalls de les ', None],
              ['reformes integrals', 'serveis/reformes-integrals-emporda.html'],
              [', les ', None],
@@ -265,7 +265,7 @@ POBLES = [
  'cta_h': '¿Quieres reformar una vivienda en Empuriabrava?',
  'cta_p': 'Cuéntanos el tipo de vivienda, las estancias, los trabajos deseados y la fecha que te conviene. '
           'Horario de contacto: de lunes a viernes, de 8 a 18 h. Sábados y domingos cerrado.',
- 'wa': 'Hola Proinstal Empordà, quisiera información para una reforma en Empuriabrava',
+ 'wa': 'Hola Proinstal Empordà, os escribo desde la web. Quisiera información para una reforma en Empuriabrava',
  'context': [['Consulta los detalles de las ', None],
              ['reformas integrales', 'es/servicios/reformas-integrales-emporda.html'],
              [', las ', None],
