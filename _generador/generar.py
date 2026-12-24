@@ -239,7 +239,7 @@ def pagina(lang, d, comu, cos_extra, schema_principal, molla):
     stylesheet = "/assets/seo-pages.css"
     if comu["id"] in ILLUSTRACIONS:
         stylesheet += "?v=20261124-illustracions"
-    analytics = '<script defer src="/assets/analytics.js?v=20261124-destins"></script>'
+    analytics = '<script defer src="/assets/analytics.js?v=20261124-destins"></script><script defer src="/clics-contacto.js"></script>'
     intro = f'<p>{e(d["intro"])}</p>'
     wa_button = f'<a class="button" href="{whatsapp}">{u["wa_btn"]}</a>'
     call_button = f'<a class="button secondary" href="tel:+{WA}" data-call-default>{u["trucar"]}</a>'
