@@ -62,7 +62,6 @@ UI = {
         "home": "/", "locale": "ca_ES",
         "wa_btn": "💬 Demanar pressupost per WhatsApp", "trucar": "📞 Trucar",
         "contact_hours": "Horari de trucades · De dilluns a divendres, de 8 a 18 h.",
-        "illustration": "Imatge il·lustrativa",
         "faq": "Preguntes freqüents", "faq_e": "Dubtes habituals",
         "on": "On treballem", "on_lead": "Sortim de Vilajuïga i treballem a tot l’Alt Empordà i a bona part del Baix Empordà.",
         "altres_serveis": "Altres serveis", "serveis_a": "Serveis a {nom}", "altres_pobles": "Altres municipis",
@@ -79,7 +78,6 @@ UI = {
         "home": "/es/", "locale": "es_ES",
         "wa_btn": "💬 Pedir presupuesto por WhatsApp", "trucar": "📞 Llamar",
         "contact_hours": "Horario de llamadas · De lunes a viernes, de 8 a 18 h.",
-        "illustration": "Imagen ilustrativa",
         "faq": "Preguntas frecuentes", "faq_e": "Dudas habituales",
         "on": "Dónde trabajamos", "on_lead": "Salimos de Vilajuïga y trabajamos en todo el Alt Empordà y en buena parte del Baix Empordà.",
         "altres_serveis": "Otros servicios", "serveis_a": "Servicios en {nom}", "altres_pobles": "Otros municipios",
@@ -96,7 +94,6 @@ UI = {
         "home": "/fr/", "locale": "fr_FR",
         "wa_btn": "💬 Demander un devis par WhatsApp", "trucar": "📞 Appeler",
         "contact_hours": "Horaires d’appel · Du lundi au vendredi, de 8 h à 18 h.",
-        "illustration": "Image illustrative",
         "faq": "Questions fréquentes", "faq_e": "Vos questions",
         "on": "Où nous intervenons", "on_lead": "Nous partons de Vilajuïga et intervenons dans tout l’Alt Empordà et une bonne partie du Baix Empordà : Roses, Empuriabrava, L’Escala, Cadaqués, Llançà, Figueres et Castelló d’Empúries.",
         "altres_serveis": "Autres services", "serveis_a": "Nos services à {nom}", "altres_pobles": "Autres communes",
@@ -233,8 +230,7 @@ def pagina(lang, d, comu, cos_extra, schema_principal, molla):
     if comu["img"]:
         side_image = f'<img src="{comu["img"]}" alt="{e(d["alt"])}" loading="lazy"{mides(comu["img"])}>'
         if comu["id"] in ILLUSTRACIONS:
-            side_image = (f'<figure class="service-illustration">{side_image}'
-                          f'<figcaption>{u["illustration"]}</figcaption></figure>')
+            side_image = f'<figure class="service-illustration">{side_image}</figure>'
     body_class = ""
     stylesheet = "/assets/seo-pages.css"
     if comu["id"] in ILLUSTRACIONS:
